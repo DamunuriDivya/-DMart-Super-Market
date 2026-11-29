@@ -358,3 +358,29 @@ def logout_page(request):
     logout(request)
     return redirect('home')
 LOGIN_URL = '/login/'
+# About Us Page
+# About Us Page
+def about(request):
+    return render(request, 'about.html')
+
+
+# Contact Us Page
+def contact(request):
+
+    if request.method == 'POST':
+
+        name = request.POST.get('name')
+        email = request.POST.get('email')
+        message = request.POST.get('message')
+
+        messages.success(
+            request,
+            'Your message submitted successfully!'
+        )
+
+        return redirect('contact')
+
+    return render(request, 'contact.html')
+# Categories Page
+def categories(request):
+    return render(request, 'categories.html')

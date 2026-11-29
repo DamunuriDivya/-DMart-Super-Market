@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="{% static 'store/css/style.css' %}">
 </head>
 
-<body>
+<body class="home-page">
 
     <header>
         <h1>🛒 DMart Super Market</h1>
@@ -16,9 +16,9 @@
     <nav>
     <a href="{% url 'home' %}">🏠 Home</a>
     <a href="{% url 'products' %}">🛍️ Products</a>
-    <a href="#">Categories</a>
-    <a href="#">About</a>
-    <a href="#">Contact</a>
+   <a href="{% url 'categories' %}">Categories</a>
+   <a href="{% url 'about' %}">About Us</a>
+<a href="{% url 'contact' %}">Contact Us</a>
 
     {% if user.is_authenticated %}
 

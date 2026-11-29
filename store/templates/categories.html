@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Categories - DMart</title>
+    <link rel="stylesheet" href="{% static 'store/css/style.css' %}">
+</head>
+<body>
+
+<header>
+    <h1>🛒 DMart Super Market</h1>
+</header>
+
+<section class="banner">
+    <h2>Product Categories</h2>
+
+    <h3>🥦 Vegetables</h3>
+    <h3>🍎 Fruits</h3>
+    <h3>🥛 Dairy Products</h3>
+    <h3>🍚 Groceries</h3>
+    <h3>🍪 Snacks</h3>
+    <h3>🧴 Personal Care</h3>
+
+    <a href="{% url 'home' %}">Back to Home</a>
+</section>
+
+</body>
+</html>

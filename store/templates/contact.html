@@ -1,0 +1,65 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us - DMart</title>
+    <link rel="stylesheet" href="{% static 'store/css/style.css' %}">
+</head>
+<body>
+
+<header>
+    <h1>🛒 DMart Super Market</h1>
+</header>
+
+<section class="banner">
+
+    <h2>Contact Us</h2>
+    <h3>Get In Touch With Us</h3>
+
+<p>📞 Phone: +91 9876543210</p>
+
+<p>📧 Email: dmart@gmail.com</p>
+
+<p>📍 Address: Visakhapatnam, Andhra Pradesh</p>
+
+<p>🕒 Working Hours: 9:00 AM - 9:00 PM</p>
+
+<h3>Send Us a Message</h3>
+
+    <p>We are happy to help you!</p>
+
+    {% if messages %}
+        {% for message in messages %}
+            <p style="color: green; font-weight: bold;">
+                {{ message }}
+            </p>
+        {% endfor %}
+    {% endif %}
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <input type="text" name="name"
+        placeholder="Enter Your Name" required>
+
+        <br><br>
+
+        <input type="email" name="email"
+        placeholder="Enter Your Email" required>
+
+        <br><br>
+
+        <textarea name="message"
+        placeholder="Enter Your Message" required></textarea>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <a href="{% url 'home' %}">Back to Home</a>
+
+</section>
+
+</body>
+</html>

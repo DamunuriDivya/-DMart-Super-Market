@@ -5,6 +5,9 @@ urlpatterns = [
     # Home and Products
     path('', views.home, name='home'),
     path('products/', views.products, name='products'),
+    path('about/', views.about, name='about'),
+path('contact/', views.contact, name='contact'),
+path('categories/', views.categories, name='categories'),
 
     # Cart URLs
     path('add-to-cart/<str:product_name>/', views.add_to_cart, name='add_to_cart'),

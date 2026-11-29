@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us - DMart</title>
+    <link rel="stylesheet" href="{% static 'store/css/style.css' %}">
+</head>
+<body>
+
+<header>
+    <h1>🛒 DMart Super Market</h1>
+</header>
+
+<section class="banner">
+    <h2>About Us</h2>
+    <p>Welcome to DMart Super Market!</p>
+
+    <p>
+        DMart Super Market provides quality products
+        at affordable prices. We offer fresh fruits,
+        vegetables, groceries, dairy products and
+        daily essentials.
+    </p>
+
+    <h3>Our Mission</h3>
+    <p>Our mission is to provide quality products
+    and the best shopping experience to customers.</p>
+
+    <a href="{% url 'home' %}">Back to Home</a>
+</section>
+
+</body>
+</html>
