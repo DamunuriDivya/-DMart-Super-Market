@@ -67,6 +67,7 @@ input {
     border: 1px solid #ccc;
     border-radius: 5px;
 }
+
 /* Header */
 header {
     background-color: #087f23;
@@ -85,12 +86,11 @@ header nav a {
 }
 
 /* Banner */
-/* Home Page Banner */
 .banner {
     background: linear-gradient(
-        rgba(0,0,0,0.3),
-        rgba(0,0,0,0.3)
-    ), url("../images/home-banner.jpg");
+        rgba(0, 0, 0, 0.3),
+        rgba(0, 0, 0, 0.3)
+    ), url("../images/home_banner.jpg");
 
     background-size: cover;
     background-position: center;
@@ -111,6 +111,20 @@ header nav a {
 .banner p {
     font-size: 20px;
     color: white;
+}
+
+/* Home Page Background */
+.home-page {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.3),
+        rgba(0, 0, 0, 0.3)
+    ), url("../images/home_banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
 }
 
 /* Categories */
@@ -144,8 +158,8 @@ footer {
     padding: 15px;
     margin-top: 30px;
 }
-/* Login Page */
 
+/* Login Page */
 .login-box {
     width: 350px;
     background-color: white;
@@ -178,16 +192,4 @@ footer {
 .login-box button {
     width: 100%;
     margin-top: 10px;
-}
-.home-page {
-    background-image: linear-gradient(
-        rgba(0, 0, 0, 0.4),
-        rgba(0, 0, 0, 0.4)
-    ), url("../images/home_banner.jpg");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    min-height: 100vh;
 }
